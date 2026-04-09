@@ -1,0 +1,2 @@
+# wordko-privacy
+wordko-privacy
